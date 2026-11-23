@@ -1,0 +1,15 @@
+{
+  "model": "u2net_human_seg",
+  "variants": {
+    "desktop": {
+      "count": 288,
+      "width": 480,
+      "height": 270
+    },
+    "mobile": {
+      "count": 328,
+      "width": 270,
+      "height": 480
+    }
+  }
+}

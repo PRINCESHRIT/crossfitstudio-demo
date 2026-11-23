@@ -1,0 +1,42 @@
+{
+ "desktop": {
+  "count": 288,
+  "width": 1920,
+  "height": 1080,
+  "duration": 12.0,
+  "fps": 24,
+  "ext": "webp",
+  "finaleReveal": 271,
+  "chapters": {
+   "open": 0,
+   "aerobics": 48,
+   "kickboxing": 62,
+   "crossfit": 115,
+   "yoga": 139,
+   "weights": 165,
+   "cycling": 212,
+   "hiit": 229,
+   "finale": 247
+  }
+ },
+ "mobile": {
+  "count": 328,
+  "width": 1080,
+  "height": 1920,
+  "duration": 13.667,
+  "fps": 24,
+  "ext": "webp",
+  "finaleReveal": 289,
+  "chapters": {
+   "open": 0,
+   "aerobics": 39,
+   "kickboxing": 53,
+   "crossfit": 106,
+   "yoga": 156,
+   "weights": 180,
+   "cycling": 231,
+   "hiit": 253,
+   "finale": 282
+  }
+ }
+}
